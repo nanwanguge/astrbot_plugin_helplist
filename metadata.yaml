@@ -1,0 +1,6 @@
+name: "astrbot_plugin_helplist"
+display_name: "帮助菜单"
+description: "可编辑的多级帮助菜单，使用 /help 命令，支持主菜单与子菜单。"
+author: "南湾故歌"
+version: "1.0.0"
+repo: "https://github.com/nanwanguge/astrbot_plugin_helplist"
